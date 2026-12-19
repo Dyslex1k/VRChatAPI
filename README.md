@@ -8,7 +8,7 @@ The full, spec-derived endpoint reference is in [Endpoints.md](Endpoints.md). It
 
 In Xcode, add this repository using **File > Add Package Dependencies**, then add the `VRChatAPI` product to your app target. Add the `OpenAPIURLSession` product from Apple's `swift-openapi-urlsession` package too if your app uses the URLSession transport shown below.
 
-The package currently requires Swift tools 6.4 or newer. The generated API is public and available by importing `VRChatAPI`.
+The package requires Swift tools 6.4 or newer and supports macOS 10.15+, Mac Catalyst 13+, iOS 13+, tvOS 13+, watchOS 6+, and visionOS 1+. The generated API is public and available by importing `VRChatAPI`.
 
 ## Create a client and call an endpoint
 
